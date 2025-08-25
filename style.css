@@ -1,0 +1,57 @@
+/* Background with gradient */
+body {
+  background: linear-gradient(120deg, #7b470e 0%, #a12ac9 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glassmorphism Card */
+.contact-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  width: 380px;
+}
+
+/* Fancy Button */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  padding: 10px;
+  transition: 0.3s ease-in-out;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Contact Item */
+.contact-item {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Contact text */
+.contact-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.contact-phone {
+  color: gray;
+  font-size: 0.9rem;
+}
